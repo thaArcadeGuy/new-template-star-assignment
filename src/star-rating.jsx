@@ -1,3 +1,5 @@
+import { range } from "./util.js"
+
 function StarRating({ rating }) {
   /*
     Here's the markup for a single star:
@@ -13,6 +15,7 @@ function StarRating({ rating }) {
     based on the `rating` prop.
     If the rating is 4, we need 4 copies.
   */
+  const stars = range(rating)
 
   return (
     <div className="star-wrapper">
